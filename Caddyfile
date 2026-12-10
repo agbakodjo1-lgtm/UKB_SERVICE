@@ -1,0 +1,24 @@
+{
+	admin off
+	persist_config off
+	auto_https off
+
+	frankenphp {
+		{$FRANKENPHP_CONFIG}
+	}
+}
+
+:{$PORT:80} {
+	root * /app
+	encode zstd br gzip
+
+	@privateUploads path /uploads/coupons/* /uploads/network_audio/* /uploads/manual_payment_receipts/*
+	respond @privateUploads "Not found" 404
+
+	file_server {
+		hide .git
+		hide .env*
+	}
+
+	php_server
+}

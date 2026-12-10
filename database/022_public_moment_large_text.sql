@@ -1,0 +1,2 @@
+ALTER TABLE public_moments
+    MODIFY COLUMN content LONGTEXT DEFAULT NULL;

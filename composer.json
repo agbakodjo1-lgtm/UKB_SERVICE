@@ -1,0 +1,13 @@
+{
+  "name": "ukb-service/api",
+  "description": "Ukb_Service PHP API",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-fileinfo": "*",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "agence104/livekit-server-sdk": "^1.3"
+  }
+}

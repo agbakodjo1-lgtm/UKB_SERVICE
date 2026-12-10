@@ -1,0 +1,2 @@
+ALTER TABLE networks
+    ADD COLUMN max_members INT NULL DEFAULT NULL;

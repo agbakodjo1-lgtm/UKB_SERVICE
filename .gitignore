@@ -1,0 +1,31 @@
+/.env
+/.env.*
+/mobile_app/.dart_tool/
+/mobile_app/build/
+/mobile_app/android/.gradle/
+/mobile_app/android/local.properties
+/mobile_app/ios/Flutter/ephemeral/
+/mobile_app/ios/Flutter/Generated.xcconfig
+/mobile_app/ios/Flutter/flutter_export_environment.sh
+/uploads/profiles/**
+!/uploads/profiles/.htaccess
+/uploads/coupons/**
+!/uploads/coupons/.htaccess
+/uploads/network_audio/**
+!/uploads/network_audio/.htaccess
+
+# Dependencies PHP
+/vendor/
+
+# APK volumineux
+*.apk
+
+# Donnees personnelles et medias utilisateurs
+/uploads/network_wins/**
+!/uploads/network_wins/.htaccess
+
+/uploads/public_moments/**
+!/uploads/public_moments/.htaccess
+
+# Configurations locales sensibles
+/config.php
